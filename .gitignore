@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.test_out/
+.gui_output/
+.DS_Store
+out/
+dist/
+build/
+*.spec
+
